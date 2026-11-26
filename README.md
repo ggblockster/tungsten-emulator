@@ -12,7 +12,6 @@ With emulation powered by WASM-RetroArch, you can emulate games at a reasonable 
 Tungsten's UI is structured similar to Steam Desktop's, so it should be easy to use.
 
 ![Collection](/assets/img/screenshots/1.png)
-(source: **ggblockster**, 2026; Tungsten Emulator v1.3.0; ggblockster's Collection)
 
 ---
 
